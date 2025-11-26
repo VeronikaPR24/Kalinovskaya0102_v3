@@ -1,0 +1,11 @@
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\bin\Debug\DemoExm.exe.config
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\bin\Debug\DemoExm.exe
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\bin\Debug\DemoExm.pdb
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.csproj.AssemblyReference.cache
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.Form1.resources
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.Properties.Resources.resources
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.csproj.GenerateResource.cache
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.csproj.CoreCompileInputs.cache
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.exe
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.pdb
+C:\Users\konfetkakrasotka\Desktop\мироша\DemoExm\DemoExm\obj\Debug\DemoExm.exe.config
